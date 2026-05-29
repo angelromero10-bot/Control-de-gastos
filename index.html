@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bloc de Notas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h1>Bloc</h1>
+        <button id="themeToggle" class="icon-btn" aria-label="Alternar tema">🌓</button>
+      </div>
+
+      <div class="sidebar-controls">
+        <button id="newNoteBtn" class="primary">+ Nueva Nota</button>
+        <input id="search" type="search" placeholder="Buscar notas..." />
+      </div>
+
+      <ul id="notesList" class="notes-list" aria-label="Lista de notas">
+        <!-- Lista de notas renderizada por JS -->
+      </ul>
+
+      <div class="sidebar-footer">
+        <small>Notas guardadas automáticamente en tu navegador.</small>
+      </div>
+    </aside>
+
+    <main class="editor">
+      <div class="editor-actions">
+        <input id="noteTitle" class="title-input" placeholder="Título..." />
+        <div class="actions-right">
+          <button id="exportBtn" class="icon-btn">📥 Exportar</button>
+          <button id="deleteBtn" class="danger">🗑 Eliminar</button>
+        </div>
+      </div>
+
+      <textarea id="noteBody" class="body-textarea" placeholder="Escribe tu nota aquí..."></textarea>
+
+      <div id="emptyState" class="empty-state">
+        <p>No hay notas. Crea una nueva nota para comenzar.</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
